@@ -6,6 +6,16 @@ Cloud-hosted price monitoring and strategy comparisons for XST.TO and XQQ.TO.
 - `src/` — Source code for analysis and comparison
 - `tests/` — Unit tests
 
+## Per-stock switch validation
+
+The dashboard is multipage: **Live Monitor**, **All stocks** (ranking), and one
+page per ticker (XST, XUT, XDV, XEI, XIC, RBNK, VDY, CDZ, FSTA). Each page backtests
+holding that ticker and switching to XQQ.TO (CAD tickers) or QQQ (US tickers) at a
++/-3% or +/-5% close-price premium over 2 and 5 years, compared with holding,
+Nasdaq-only and 50/50. To add a ticker, append it to `TICKERS` in
+`src/stock_research.py` and run `python -m src.stock_research` (the historical
+data workflow also refreshes `src/stock_research/` daily closes).
+
 ## Fully remote operation
 
 Your computer can be turned off:

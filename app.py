@@ -1,5 +1,6 @@
-"""Streamlit Cloud entrypoint for the XST vs XQQ dashboard."""
+﻿"""Streamlit entrypoint: live monitor plus one page per stock."""
 
-import runpy
+from src.entry import run
 
-runpy.run_module("src.dashboard", run_name="__main__")
+run()
+

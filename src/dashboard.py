@@ -46,7 +46,10 @@ DEFAULT_SWITCH_INPUTS = {
     "approx_amount_cad": 440000.0,
 }
 
-st.set_page_config(page_title="XST vs XQQ Monitor", layout="wide")
+try:
+    st.set_page_config(page_title="XST vs XQQ Monitor", layout="wide")
+except st.errors.StreamlitAPIException:
+    pass  # already configured by the multipage entrypoint
 st.title("XST vs XQQ Live Monitor")
 
 
