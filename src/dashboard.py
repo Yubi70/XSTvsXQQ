@@ -8,9 +8,20 @@ from io import StringIO
 from pathlib import Path
 
 import math
+import sys
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
+
+if __name__ == "__main__" and not __package__:
+    root = str(Path(__file__).resolve().parent.parent)
+    if root not in sys.path:
+        sys.path.insert(0, root)
+    from src.entry import run
+
+    run()
+    st.stop()
+
 if __package__:
     from . import github_data
     from .research_dashboard import render_research_tab
