@@ -15,6 +15,10 @@ holding that ticker and switching to XQQ.TO (CAD tickers) or QQQ (US tickers) at
 Nasdaq-only and 50/50. To add a ticker, append it to `TICKERS` in
 `src/stock_research.py` and run `python -m src.stock_research` (the historical
 data workflow also refreshes `src/stock_research/` daily closes).
+Each ticker page includes a dated, manually maintained top-holdings snapshot;
+the price-history workflow does not update fund descriptions or holdings.
+Update `src/stock_profiles.py` when adding a ticker or refreshing a snapshot,
+including its source and as-of date.
 
 ## Fully remote operation
 

@@ -46,11 +46,31 @@ def page_script():
     render_overview()
 
 
+def profile_pages_script():
+    from src.stock_pages import render_stock_page
+    from src.stock_research import TICKERS
+    for ticker in TICKERS:
+        render_stock_page(ticker)
+    render_stock_page("NEW.TO")
+
+
 class TestStockPages(unittest.TestCase):
     def test_pages_render_without_error(self):
         at = AppTest.from_function(page_script, default_timeout=60).run()
         self.assertEqual(len(at.exception), 0)
         self.assertEqual(at.title[0].value, "XDV.TO vs XQQ.TO")
+
+    def test_fund_profiles_show_holdings_dates_and_sources(self):
+        at = AppTest.from_function(profile_pages_script, default_timeout=60).run()
+        self.assertFalse(at.exception)
+        holdings = [item.value for item in at.markdown if "Largest holdings" in item.value]
+        captions = [item.value for item in at.caption if "Holdings snapshot as of" in item.value]
+        self.assertEqual(len(holdings), len(TICKERS))
+        self.assertEqual(len(captions), len(TICKERS))
+        self.assertTrue(any("Canadian Tire 9.14%" in item for item in holdings))
+        self.assertTrue(any("Walmart 14.99%" in item for item in holdings))
+        self.assertTrue(any("2026-10-31" in item and "/RBNK/holdings/" in item for item in captions))
+        self.assertTrue(any("not available" in item.value for item in at.info))
 
 
 if __name__ == "__main__":

@@ -5,10 +5,12 @@ import plotly.graph_objects as go
 import streamlit as st
 
 if __package__:
+    from .stock_profiles import PROFILES
     from .stock_research import (
         THRESHOLDS, TICKERS, YEARS, counterpart, data_path, load_closes, run_scenarios,
     )
 else:
+    from stock_profiles import PROFILES
     from stock_research import (
         THRESHOLDS, TICKERS, YEARS, counterpart, data_path, load_closes, run_scenarios,
     )
@@ -41,6 +43,18 @@ def verdict(summary: pd.DataFrame) -> str:
 def render_stock_page(ticker: str) -> None:
     nasdaq, currency = counterpart(ticker)
     st.title(f"{ticker} vs {nasdaq}")
+    st.subheader("Fund overview")
+    profile = PROFILES.get(ticker)
+    if profile is None:
+        st.info("Fund description and holdings are not available for this ticker.")
+    else:
+        st.write(profile.description)
+        holdings = " · ".join(f"{name} {weight:.2f}%" for name, weight in profile.holdings)
+        st.markdown(f"**Largest holdings:** {holdings}")
+        st.caption(
+            f"Holdings snapshot as of {profile.as_of}; weights can change and are not live. "
+            f"[Source: Stock Analysis / Finnhub]({profile.source})"
+        )
     st.caption(f"Start in {ticker}; switch to {nasdaq} when {ticker} trades at least the threshold % "
                f"above it, and back when it is that far below. Currency: {currency}.")
     if not data_path(ticker).exists():
