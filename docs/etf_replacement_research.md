@@ -1,6 +1,6 @@
 # XUT replacement research: original-method pilot
 
-Data cutoff: **2026-12-03**. Retrieved: 2026-12-03T22:07:45.144703+00:00.
+Data cutoff: **2026-12-08**. Retrieved: 2026-12-08T22:05:41.233110+00:00.
 
 ## Method
 
@@ -14,45 +14,45 @@ Raw share-price differences are not valuations. Share denominations and splits c
 
 | Pair / currency | Years | Threshold | Strategy | Return | CAGR | Max drawdown | Switches | Excess vs 50/50 (pp) |
 |---|---:|---:|---|---:|---:|---:|---:|---:|
-| XUT.TO/XQQ.TO (CAD) | 5 | 3% | Switching | 66.17% | 10.69% | -28.72% | 6 | +17.76 |
-| XUT.TO/XQQ.TO (CAD) | 5 | 3% | Defensive only | 33.89% | 6.01% | -32.21% | 0 | -14.53 |
-| XUT.TO/XQQ.TO (CAD) | 5 | 3% | Nasdaq only | 62.94% | 10.26% | -36.08% | 0 | +14.53 |
-| XUT.TO/XQQ.TO (CAD) | 5 | 3% | 50/50 | 48.41% | 8.22% | -24.88% | 0 | +0.00 |
-| XUT.TO/XQQ.TO (CAD) | 5 | 5% | Switching | 71.50% | 11.39% | -22.83% | 4 | +23.09 |
-| XUT.TO/XQQ.TO (CAD) | 5 | 5% | Defensive only | 33.89% | 6.01% | -32.21% | 0 | -14.53 |
-| XUT.TO/XQQ.TO (CAD) | 5 | 5% | Nasdaq only | 62.94% | 10.26% | -36.08% | 0 | +14.53 |
-| XUT.TO/XQQ.TO (CAD) | 5 | 5% | 50/50 | 48.41% | 8.22% | -24.88% | 0 | +0.00 |
-| XUT.TO/XQQ.TO (CAD) | 2 | 3% | Switching | 37.08% | 17.09% | -12.73% | 0 | +5.94 |
-| XUT.TO/XQQ.TO (CAD) | 2 | 3% | Defensive only | 37.08% | 17.09% | -12.73% | 0 | +5.94 |
-| XUT.TO/XQQ.TO (CAD) | 2 | 3% | Nasdaq only | 25.21% | 11.90% | -22.81% | 0 | -5.94 |
-| XUT.TO/XQQ.TO (CAD) | 2 | 3% | 50/50 | 31.14% | 14.53% | -13.90% | 0 | +0.00 |
-| XUT.TO/XQQ.TO (CAD) | 2 | 5% | Switching | 37.08% | 17.09% | -12.73% | 0 | +5.94 |
-| XUT.TO/XQQ.TO (CAD) | 2 | 5% | Defensive only | 37.08% | 17.09% | -12.73% | 0 | +5.94 |
-| XUT.TO/XQQ.TO (CAD) | 2 | 5% | Nasdaq only | 25.21% | 11.90% | -22.81% | 0 | -5.94 |
-| XUT.TO/XQQ.TO (CAD) | 2 | 5% | 50/50 | 31.14% | 14.53% | -13.90% | 0 | +0.00 |
-| XST.TO/XQQ.TO (CAD) | 5 | 3% | Switching | 207.43% | 25.19% | -30.65% | 13 | +130.53 |
-| XST.TO/XQQ.TO (CAD) | 5 | 3% | Defensive only | 90.86% | 13.80% | -10.72% | 0 | +13.96 |
-| XST.TO/XQQ.TO (CAD) | 5 | 3% | Nasdaq only | 62.94% | 10.26% | -36.08% | 0 | -13.96 |
-| XST.TO/XQQ.TO (CAD) | 5 | 3% | 50/50 | 76.90% | 12.09% | -18.51% | 0 | +0.00 |
-| XST.TO/XQQ.TO (CAD) | 5 | 5% | Switching | 222.74% | 26.41% | -30.65% | 9 | +145.84 |
-| XST.TO/XQQ.TO (CAD) | 5 | 5% | Defensive only | 90.86% | 13.80% | -10.72% | 0 | +13.96 |
-| XST.TO/XQQ.TO (CAD) | 5 | 5% | Nasdaq only | 62.94% | 10.26% | -36.08% | 0 | -13.96 |
-| XST.TO/XQQ.TO (CAD) | 5 | 5% | 50/50 | 76.90% | 12.09% | -18.51% | 0 | +0.00 |
-| XST.TO/XQQ.TO (CAD) | 2 | 3% | Switching | 88.11% | 37.18% | -18.04% | 11 | +62.98 |
-| XST.TO/XQQ.TO (CAD) | 2 | 3% | Defensive only | 25.06% | 11.84% | -10.72% | 0 | -0.07 |
-| XST.TO/XQQ.TO (CAD) | 2 | 3% | Nasdaq only | 25.21% | 11.90% | -22.81% | 0 | +0.07 |
-| XST.TO/XQQ.TO (CAD) | 2 | 3% | 50/50 | 25.13% | 11.87% | -13.33% | 0 | +0.00 |
-| XST.TO/XQQ.TO (CAD) | 2 | 5% | Switching | 63.74% | 27.98% | -16.99% | 5 | +38.61 |
-| XST.TO/XQQ.TO (CAD) | 2 | 5% | Defensive only | 25.06% | 11.84% | -10.72% | 0 | -0.07 |
-| XST.TO/XQQ.TO (CAD) | 2 | 5% | Nasdaq only | 25.21% | 11.90% | -22.81% | 0 | +0.07 |
-| XST.TO/XQQ.TO (CAD) | 2 | 5% | 50/50 | 25.13% | 11.87% | -13.33% | 0 | +0.00 |
+| XUT.TO/XQQ.TO (CAD) | 5 | 3% | Switching | 64.13% | 10.42% | -28.72% | 6 | +22.50 |
+| XUT.TO/XQQ.TO (CAD) | 5 | 3% | Defensive only | 32.25% | 5.75% | -32.21% | 0 | -9.39 |
+| XUT.TO/XQQ.TO (CAD) | 5 | 3% | Nasdaq only | 51.02% | 8.60% | -36.08% | 0 | +9.39 |
+| XUT.TO/XQQ.TO (CAD) | 5 | 3% | 50/50 | 41.63% | 7.21% | -24.73% | 0 | +0.00 |
+| XUT.TO/XQQ.TO (CAD) | 5 | 5% | Switching | 69.40% | 11.12% | -22.83% | 4 | +27.77 |
+| XUT.TO/XQQ.TO (CAD) | 5 | 5% | Defensive only | 32.25% | 5.75% | -32.21% | 0 | -9.39 |
+| XUT.TO/XQQ.TO (CAD) | 5 | 5% | Nasdaq only | 51.02% | 8.60% | -36.08% | 0 | +9.39 |
+| XUT.TO/XQQ.TO (CAD) | 5 | 5% | 50/50 | 41.63% | 7.21% | -24.73% | 0 | +0.00 |
+| XUT.TO/XQQ.TO (CAD) | 2 | 3% | Switching | 37.61% | 17.35% | -12.73% | 0 | +8.88 |
+| XUT.TO/XQQ.TO (CAD) | 2 | 3% | Defensive only | 37.61% | 17.35% | -12.73% | 0 | +8.88 |
+| XUT.TO/XQQ.TO (CAD) | 2 | 3% | Nasdaq only | 19.84% | 9.49% | -22.81% | 0 | -8.88 |
+| XUT.TO/XQQ.TO (CAD) | 2 | 3% | 50/50 | 28.72% | 13.49% | -13.08% | 0 | +0.00 |
+| XUT.TO/XQQ.TO (CAD) | 2 | 5% | Switching | 37.61% | 17.35% | -12.73% | 0 | +8.88 |
+| XUT.TO/XQQ.TO (CAD) | 2 | 5% | Defensive only | 37.61% | 17.35% | -12.73% | 0 | +8.88 |
+| XUT.TO/XQQ.TO (CAD) | 2 | 5% | Nasdaq only | 19.84% | 9.49% | -22.81% | 0 | -8.88 |
+| XUT.TO/XQQ.TO (CAD) | 2 | 5% | 50/50 | 28.72% | 13.49% | -13.08% | 0 | +0.00 |
+| XST.TO/XQQ.TO (CAD) | 5 | 3% | Switching | 192.66% | 23.96% | -30.65% | 13 | +122.60 |
+| XST.TO/XQQ.TO (CAD) | 5 | 3% | Defensive only | 89.11% | 13.59% | -10.72% | 0 | +19.05 |
+| XST.TO/XQQ.TO (CAD) | 5 | 3% | Nasdaq only | 51.02% | 8.60% | -36.08% | 0 | -19.05 |
+| XST.TO/XQQ.TO (CAD) | 5 | 3% | 50/50 | 70.06% | 11.21% | -18.29% | 0 | +0.00 |
+| XST.TO/XQQ.TO (CAD) | 5 | 5% | Switching | 207.24% | 25.17% | -30.65% | 9 | +137.18 |
+| XST.TO/XQQ.TO (CAD) | 5 | 5% | Defensive only | 89.11% | 13.59% | -10.72% | 0 | +19.05 |
+| XST.TO/XQQ.TO (CAD) | 5 | 5% | Nasdaq only | 51.02% | 8.60% | -36.08% | 0 | -19.05 |
+| XST.TO/XQQ.TO (CAD) | 5 | 5% | 50/50 | 70.06% | 11.21% | -18.29% | 0 | +0.00 |
+| XST.TO/XQQ.TO (CAD) | 2 | 3% | Switching | 80.05% | 34.26% | -18.04% | 11 | +57.49 |
+| XST.TO/XQQ.TO (CAD) | 2 | 3% | Defensive only | 25.28% | 11.95% | -10.72% | 0 | +2.72 |
+| XST.TO/XQQ.TO (CAD) | 2 | 3% | Nasdaq only | 19.84% | 9.49% | -22.81% | 0 | -2.72 |
+| XST.TO/XQQ.TO (CAD) | 2 | 3% | 50/50 | 22.56% | 10.73% | -13.31% | 0 | +0.00 |
+| XST.TO/XQQ.TO (CAD) | 2 | 5% | Switching | 57.60% | 25.60% | -16.70% | 5 | +35.04 |
+| XST.TO/XQQ.TO (CAD) | 2 | 5% | Defensive only | 25.28% | 11.95% | -10.72% | 0 | +2.72 |
+| XST.TO/XQQ.TO (CAD) | 2 | 5% | Nasdaq only | 19.84% | 9.49% | -22.81% | 0 | -2.72 |
+| XST.TO/XQQ.TO (CAD) | 2 | 5% | 50/50 | 22.56% | 10.73% | -13.31% | 0 | +0.00 |
 
 ## Assessment
 
-- 5y at +/-3%: **6 switches**, return **+66.17%**, excess vs 50/50 **+17.76 pp**.
-- 5y at +/-5%: **4 switches**, return **+71.50%**, excess vs 50/50 **+23.09 pp**.
-- 2y at +/-3%: **0 switches**, return **+37.08%**, excess vs 50/50 **+5.94 pp**.
-- 2y at +/-5%: **0 switches**, return **+37.08%**, excess vs 50/50 **+5.94 pp**.
+- 5y at +/-3%: **6 switches**, return **+64.13%**, excess vs 50/50 **+22.50 pp**.
+- 5y at +/-5%: **4 switches**, return **+69.40%**, excess vs 50/50 **+27.77 pp**.
+- 2y at +/-3%: **0 switches**, return **+37.61%**, excess vs 50/50 **+8.88 pp**.
+- 2y at +/-5%: **0 switches**, return **+37.61%**, excess vs 50/50 **+8.88 pp**.
 
 Assess both thresholds and windows together, including drawdown and excess returns. Any observed advantage is specific to these raw price levels and same-close assumptions; it does not establish a robust or directly executable XST replacement. Some scenarios have no switches and simply hold XUT; earlier switches do not establish ongoing switching activity. XUT switching underperforms the XST/XQQ switching reference in every tested scenario.
 
@@ -60,16 +60,16 @@ XUT replaces the earlier XLP pilot. Both pairs now use CAD and retain XQQ; live 
 
 ## Data coverage, liquidity and return correlations
 
-- **XUT.TO (CAD)**: 2021-12-03 to 2026-12-03; 1255 sessions; 0 missing; 30-day average volume 664,472 shares / 24,708,891 CAD traded; 90-day averages 538,057 shares / 19,258,556 CAD. Provider-reported split events: [{"date": "2021-12-30", "ratio": 0.983}].
+- **XUT.TO (CAD)**: 2021-12-08 to 2026-12-08; 1255 sessions; 0 missing; 30-day average volume 604,601 shares / 22,772,334 CAD traded; 90-day averages 541,039 shares / 19,399,782 CAD. Provider-reported split events: [{"date": "2021-12-30", "ratio": 0.983}].
   iShares S&P/TSX Capped Utilities Index ETF; Canadian utilities, not consumer staples; inception 2011-04-12. [Issuer](https://www.blackrock.com/ca/investors/en/literature/fact-sheet/xut-ishares-s-p-tsx-capped-utilities-index-etf-fund-fact-sheet-en-ca.pdf).
-- **XST.TO (CAD)**: 2021-12-03 to 2026-12-03; 1255 sessions; 0 missing; 30-day average volume 61,753 shares / 4,295,624 CAD traded; 90-day averages 35,568 shares / 2,410,409 CAD. Provider-reported split events: [{"date": "2021-12-30", "ratio": 0.988}, {"date": "2024-08-09", "ratio": 2.0}, {"date": "2024-12-30", "ratio": 0.967}].
+- **XST.TO (CAD)**: 2021-12-08 to 2026-12-08; 1255 sessions; 0 missing; 30-day average volume 67,121 shares / 4,680,493 CAD traded; 90-day averages 37,705 shares / 2,561,422 CAD. Provider-reported split events: [{"date": "2021-12-30", "ratio": 0.988}, {"date": "2024-08-09", "ratio": 2.0}, {"date": "2024-12-30", "ratio": 0.967}].
   Canadian consumer staples reference. [Issuer](https://www.blackrock.com/ca/investors/en/products/239840/ishares-sptsx-capped-consumer-staples-index-etf).
-- **XQQ.TO (CAD)**: 2021-12-03 to 2026-12-03; 1255 sessions; 0 missing; 30-day average volume 418,164 shares / 27,403,806 CAD traded; 90-day averages 299,880 shares / 20,900,949 CAD. Provider-reported split events: [{"date": "2021-12-30", "ratio": 0.965}, {"date": "2024-08-09", "ratio": 3.0}].
+- **XQQ.TO (CAD)**: 2021-12-08 to 2026-12-08; 1255 sessions; 0 missing; 30-day average volume 438,395 shares / 28,602,845 CAD traded; 90-day averages 303,654 shares / 21,122,559 CAD. Provider-reported split events: [{"date": "2021-12-30", "ratio": 0.965}, {"date": "2024-08-09", "ratio": 3.0}].
   Nasdaq-100 CAD-hedged reference. [Issuer](https://www.blackrock.com/ca/investors/en/products/239698/ishares-nasdaq-100-index-etf-cadhedged-fund).
-- XUT.TO/XQQ.TO, 5y: 2021-12-03 to 2026-12-03, 1255 paired sessions; return correlation 0.2428; last-year correlation -0.0673 (252 returns).
-- XUT.TO/XQQ.TO, 2y: 2024-12-03 to 2026-12-03, 503 paired sessions; return correlation 0.1538; last-year correlation -0.0673 (252 returns).
-- XST.TO/XQQ.TO, 5y: 2021-12-03 to 2026-12-03, 1255 paired sessions; return correlation 0.1770; last-year correlation -0.1861 (252 returns).
-- XST.TO/XQQ.TO, 2y: 2024-12-03 to 2026-12-03, 503 paired sessions; return correlation -0.0482; last-year correlation -0.1861 (252 returns).
+- XUT.TO/XQQ.TO, 5y: 2021-12-08 to 2026-12-08, 1255 paired sessions; return correlation 0.2397; last-year correlation -0.0732 (252 returns).
+- XUT.TO/XQQ.TO, 2y: 2024-12-09 to 2026-12-08, 502 paired sessions; return correlation 0.1473; last-year correlation -0.0732 (252 returns).
+- XST.TO/XQQ.TO, 5y: 2021-12-08 to 2026-12-08, 1255 paired sessions; return correlation 0.1734; last-year correlation -0.1928 (252 returns).
+- XST.TO/XQQ.TO, 2y: 2024-12-09 to 2026-12-08, 502 paired sessions; return correlation -0.0522; last-year correlation -0.1928 (252 returns).
 
 ## Reproducibility
 
