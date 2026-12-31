@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "pilot": "XUT",
-  "cutoff": "2026-12-30",
-  "requested_start": "2021-12-30",
-  "retrieved_at": "2026-12-30T22:05:58.941601+00:00",
+  "cutoff": "2026-12-31",
+  "requested_start": "2021-12-31",
+  "retrieved_at": "2026-12-31T22:05:50.386838+00:00",
   "provider": "Yahoo Finance via yfinance 1.9.0; auto_adjust=False, actions=True",
   "methodology": "Original method: premium = (defensive ETF Close - Nasdaq Close) / Nasdaq Close * 100; thresholds +/-3% and +/-5%; start in the defensive ETF; switch only to the opposite ETF. Defensive means XUT (utilities) in the pilot and XST (consumer staples) in the reference. Earn each day's return in the previous holding, then execute at that day's close. Initial capital 10,000 in each pair's own currency; fractional shares; unrebalanced 50/50 benchmark. No dividends, fees, slippage or taxes. Signals and executions at the same close are optimistic and not guaranteed executable.",
   "limitations": "Raw share-price differences are not valuations. Share denominations and splits can dominate signals; Yahoo Close is not dividend-adjusted but is normally split-restated, not historical as-traded prices. No rebasing or reconstruction of as-traded prices is used. Zero-switch results are retained. Both XUT/XQQ and XST/XQQ use CAD prices, without FX conversion. XUT is a utilities sector fund, not a like-for-like consumer staples replacement. Correlations use daily returns, not price levels. Historical performance cannot establish the best future investment. XUT replaces the earlier XLP pilot; selecting a new fund after seeing XLP's results introduces selection bias. IYK, KXI, FSTA and VDC remain deferred.",
@@ -14,23 +14,18 @@
       "source": "https://www.blackrock.com/ca/investors/en/literature/fact-sheet/xut-ishares-s-p-tsx-capped-utilities-index-etf-fund-fact-sheet-en-ca.pdf",
       "description": "iShares S&P/TSX Capped Utilities Index ETF; Canadian utilities, not consumer staples; inception 2011-04-12.",
       "ticker": "XUT.TO",
-      "first_session": "2021-12-30",
-      "last_session": "2026-12-30",
+      "first_session": "2021-12-31",
+      "last_session": "2026-12-31",
       "rows": 1255,
       "missing_sessions": [],
-      "split_events": [
-        {
-          "date": "2021-12-30",
-          "ratio": 0.983
-        }
-      ],
+      "split_events": [],
       "large_close_moves": [],
       "volume_sessions_30": 30,
-      "mean_share_volume_30": 585312.3,
-      "mean_dollar_volume_30": 22763294.756862894,
+      "mean_share_volume_30": 578614.1,
+      "mean_dollar_volume_30": 22559055.58731893,
       "volume_sessions_90": 90,
-      "mean_share_volume_90": 539345.2111111111,
-      "mean_dollar_volume_90": 19602105.658280775
+      "mean_share_volume_90": 538859.1444444444,
+      "mean_dollar_volume_90": 19612646.883636646
     },
     "XST.TO": {
       "currency": "CAD",
@@ -38,15 +33,11 @@
       "source": "https://www.blackrock.com/ca/investors/en/products/239840/ishares-sptsx-capped-consumer-staples-index-etf",
       "description": "Canadian consumer staples reference.",
       "ticker": "XST.TO",
-      "first_session": "2021-12-30",
-      "last_session": "2026-12-30",
+      "first_session": "2021-12-31",
+      "last_session": "2026-12-31",
       "rows": 1255,
       "missing_sessions": [],
       "split_events": [
-        {
-          "date": "2021-12-30",
-          "ratio": 0.988
-        },
         {
           "date": "2024-08-09",
           "ratio": 2.0
@@ -58,11 +49,11 @@
       ],
       "large_close_moves": [],
       "volume_sessions_30": 30,
-      "mean_share_volume_30": 79949.36666666667,
-      "mean_dollar_volume_30": 5591130.959399923,
+      "mean_share_volume_30": 77898.5,
+      "mean_dollar_volume_30": 5446840.445251465,
       "volume_sessions_90": 90,
-      "mean_share_volume_90": 42654.23333333333,
-      "mean_dollar_volume_90": 2920175.809136624
+      "mean_share_volume_90": 42666.166666666664,
+      "mean_dollar_volume_90": 2922032.7231555516
     },
     "XQQ.TO": {
       "currency": "CAD",
@@ -70,15 +61,11 @@
       "source": "https://www.blackrock.com/ca/investors/en/products/239698/ishares-nasdaq-100-index-etf-cadhedged-fund",
       "description": "Nasdaq-100 CAD-hedged reference.",
       "ticker": "XQQ.TO",
-      "first_session": "2021-12-30",
-      "last_session": "2026-12-30",
+      "first_session": "2021-12-31",
+      "last_session": "2026-12-31",
       "rows": 1255,
       "missing_sessions": [],
       "split_events": [
-        {
-          "date": "2021-12-30",
-          "ratio": 0.965
-        },
         {
           "date": "2024-08-09",
           "ratio": 3.0
@@ -86,80 +73,80 @@
       ],
       "large_close_moves": [],
       "volume_sessions_30": 30,
-      "mean_share_volume_30": 433223.93333333335,
-      "mean_dollar_volume_30": 27921245.795315553,
+      "mean_share_volume_30": 422086.5333333333,
+      "mean_dollar_volume_30": 27195015.06857351,
       "volume_sessions_90": 90,
-      "mean_share_volume_90": 333484.64444444445,
-      "mean_dollar_volume_90": 22921613.540005833
+      "mean_share_volume_90": 334353.2888888889,
+      "mean_dollar_volume_90": 22973601.736597866
     }
   },
   "samples": [
     {
       "pair": "XUT.TO/XQQ.TO",
       "years": 5,
-      "start": "2021-12-30",
-      "end": "2026-12-30",
+      "start": "2021-12-31",
+      "end": "2026-12-31",
       "sessions": 1255,
-      "daily_return_correlation": 0.23508600886787995,
-      "one_year_return_correlation": -0.08276069248367483,
+      "daily_return_correlation": 0.2355641679705842,
+      "one_year_return_correlation": -0.07982689080136422,
       "return_observations": 1254,
       "one_year_observations": 252
     },
     {
       "pair": "XUT.TO/XQQ.TO",
       "years": 2,
-      "start": "2024-12-30",
-      "end": "2026-12-30",
+      "start": "2024-12-31",
+      "end": "2026-12-31",
       "sessions": 503,
-      "daily_return_correlation": 0.12334540140479043,
-      "one_year_return_correlation": -0.08276069248367483,
+      "daily_return_correlation": 0.12443793664224045,
+      "one_year_return_correlation": -0.07982689080136422,
       "return_observations": 502,
       "one_year_observations": 252
     },
     {
       "pair": "XST.TO/XQQ.TO",
       "years": 5,
-      "start": "2021-12-30",
-      "end": "2026-12-30",
+      "start": "2021-12-31",
+      "end": "2026-12-31",
       "sessions": 1255,
-      "daily_return_correlation": 0.1723102814769561,
-      "one_year_return_correlation": -0.18646094236330607,
+      "daily_return_correlation": 0.17263285867220457,
+      "one_year_return_correlation": -0.18344171943843493,
       "return_observations": 1254,
       "one_year_observations": 252
     },
     {
       "pair": "XST.TO/XQQ.TO",
       "years": 2,
-      "start": "2024-12-30",
-      "end": "2026-12-30",
+      "start": "2024-12-31",
+      "end": "2026-12-31",
       "sessions": 503,
-      "daily_return_correlation": -0.05723136142317226,
-      "one_year_return_correlation": -0.18646094236330607,
+      "daily_return_correlation": -0.05539797017738321,
+      "one_year_return_correlation": -0.18344171943843493,
       "return_observations": 502,
       "one_year_observations": 252
     }
   ],
   "sha256": {
-    "src/etf_research_XUT_TO_daily.csv": "8e39e91d02021797aeae0b633195bcd69b89ca9f3230d40d718817ad9af3e33c",
-    "src/etf_research_XST_TO_daily.csv": "32588c08c6e8582b9b94872e4857af59bab8575922aab1a80da9886cbc118f93",
-    "src/etf_research_XQQ_TO_daily.csv": "7eeae23300c9bfd4ada0d7b00839d1fb88f2d140585dd4565b804a75e9a3813e",
-    "src/etf_research_XUT_TO_XQQ_TO_5y_3pct_curve.csv": "d4d0435637603ca2005f552d6e7fbde05c65d1808360670b8dd70c3d7f470956",
-    "src/etf_research_XUT_TO_XQQ_TO_5y_3pct_switches.csv": "14a7ea84185ea1e14d6e1101a60c966718b4499e87b559e00c94ec3c22b33258",
-    "src/etf_research_XUT_TO_XQQ_TO_5y_5pct_curve.csv": "d8977d9129cb8daa35565dfb45bd94fe30773f8bb9c5e780b8eded6cfc7995a4",
-    "src/etf_research_XUT_TO_XQQ_TO_5y_5pct_switches.csv": "22df22e8204fc1c6584d3f0c0944767fe42b3daef9fde6df58a9ab98d53a3d4d",
-    "src/etf_research_XUT_TO_XQQ_TO_2y_3pct_curve.csv": "37caaaed4010e31f199e9dfb9d77921e39f19dd8aeba2d1fe2fa124b72c05da0",
+    "src/etf_research_XUT_TO_daily.csv": "b97270befcd452527e6b3ad30a39a80d0212055c55e734c83c01bd8cba9f3dcc",
+    "src/etf_research_XST_TO_daily.csv": "5deed03f8a683c62b7d1c5bc608f3b0417ade5ec3e58f52591a920da56b58ec5",
+    "src/etf_research_XQQ_TO_daily.csv": "0834b0d6024e2f41dd7c812c011441174d80db9b73a08210742554cd3e7f836d",
+    "src/etf_research_XUT_TO_XQQ_TO_5y_3pct_curve.csv": "435719eb0ec304630246ac2cc79ae2057716e9566512c072174c1e9272036e06",
+    "src/etf_research_XUT_TO_XQQ_TO_5y_3pct_switches.csv": "490169647fcce7128ca1c538c68fefe2e01c28b4310082a7caa8e9e656b55c1f",
+    "src/etf_research_XUT_TO_XQQ_TO_5y_5pct_curve.csv": "e3b35fa1fb07c730424511d163e05700355f3b131073825cab53eb8c896e4739",
+    "src/etf_research_XUT_TO_XQQ_TO_5y_5pct_switches.csv": "edc2d7123d0eb7699e72777e5de6a1bf6af4b7df5098172a60e9ea32059dd08d",
+    "src/etf_research_XUT_TO_XQQ_TO_2y_3pct_curve.csv": "65164f408d06690f4604b0f5e19a7ebbd4b9e393f2aada41e1c3028e10158ed1",
     "src/etf_research_XUT_TO_XQQ_TO_2y_3pct_switches.csv": "52a25bb3ac8e07b6a3034d49df67f1f06ae807ccbae0c1b9e6c6a01784850c74",
-    "src/etf_research_XUT_TO_XQQ_TO_2y_5pct_curve.csv": "37caaaed4010e31f199e9dfb9d77921e39f19dd8aeba2d1fe2fa124b72c05da0",
+    "src/etf_research_XUT_TO_XQQ_TO_2y_5pct_curve.csv": "65164f408d06690f4604b0f5e19a7ebbd4b9e393f2aada41e1c3028e10158ed1",
     "src/etf_research_XUT_TO_XQQ_TO_2y_5pct_switches.csv": "52a25bb3ac8e07b6a3034d49df67f1f06ae807ccbae0c1b9e6c6a01784850c74",
-    "src/etf_research_XST_TO_XQQ_TO_5y_3pct_curve.csv": "a652f259749b0c34f7aa6471a776deb0249700e92b219cad9e323d6d4e080c69",
-    "src/etf_research_XST_TO_XQQ_TO_5y_3pct_switches.csv": "34baa7560f16e4d371f1952daca899655ae3f3e352c7618296fa3377b65a4d53",
-    "src/etf_research_XST_TO_XQQ_TO_5y_5pct_curve.csv": "aadcb2604c4428e7e9fe0adfc2e0ec437524f12dba8d86e18aa36b38ae7abe4b",
-    "src/etf_research_XST_TO_XQQ_TO_5y_5pct_switches.csv": "4cd378ff50876c4ce626b619f1faefc2dd982cea74446009ef31e52ad4eeeb60",
-    "src/etf_research_XST_TO_XQQ_TO_2y_3pct_curve.csv": "e52cbc1c9c66e39f0304d1a93c7117af7470a6653bade1524b476abaa1a4012b",
-    "src/etf_research_XST_TO_XQQ_TO_2y_3pct_switches.csv": "beacafbcf5a6c39ed7509d5d3831e28682aa7d8d4691d04047423e74a7a0ba47",
-    "src/etf_research_XST_TO_XQQ_TO_2y_5pct_curve.csv": "0c63c68ed811c623948b26f20f1d973768b9ec0e37acd49c1911e900bf3e9612",
-    "src/etf_research_XST_TO_XQQ_TO_2y_5pct_switches.csv": "69f15a9203841fe485d8c274e1ae1b12156806ff13b77d5cfdee585dd612afcd",
-    "src/etf_research_summary.csv": "8248ec6667bf5c6199f5ca507c05ea3bedeb5fa6a311c71e0993830dc2e7db05",
-    "docs/etf_replacement_research.md": "fc397ddf9eed17fa54fb62f6174f545331e01c14cb7f16b936b8ba5084b45f25"
+    "src/etf_research_XST_TO_XQQ_TO_5y_3pct_curve.csv": "2886d8b5d3ca84723fed5b78cc9fa4fa5ee395a61f2f706e300b171ad167cff8",
+    "src/etf_research_XST_TO_XQQ_TO_5y_3pct_switches.csv": "38285466c5a5b20fa4426a0faf3a7286f272d6a2118d8574a52eea2d4101976a",
+    "src/etf_research_XST_TO_XQQ_TO_5y_5pct_curve.csv": "6f74ccad4eb56fe91bcff6590b5ce36068a231878204595d75a192fe4aa26d80",
+    "src/etf_research_XST_TO_XQQ_TO_5y_5pct_switches.csv": "dcf47359319b490e54419f9607e5e526b3aa8467ddd462dc020554b64e17fe6a",
+    "src/etf_research_XST_TO_XQQ_TO_2y_3pct_curve.csv": "1d90988ce23e24f553f6fe87d4f95fe89fa374b7e815209c6510f8215b28ed4e",
+    "src/etf_research_XST_TO_XQQ_TO_2y_3pct_switches.csv": "9404ff4f39485b446d8b3a9c1e335fbb1ddb65f99bca27575bc2e10c08e757c9",
+    "src/etf_research_XST_TO_XQQ_TO_2y_5pct_curve.csv": "7c150978dfae06b7377e84af1724ed18697bb75d0bf13ef1dccd689992679f0e",
+    "src/etf_research_XST_TO_XQQ_TO_2y_5pct_switches.csv": "e360dbc741ceb65878fc7cd707a6f7ad26ee8811aafac71f6c9943bbbff81dee",
+    "src/etf_research_summary.csv": "091505b1020d87dcd35f249f5c710a04bef549778625e10d6912f0676f34b1e6",
+    "docs/etf_replacement_research.md": "82ac95e4bda8393217bf534cec7ed28ee1afe843dd568e5d6b2eebd88bdea024"
   }
 }
